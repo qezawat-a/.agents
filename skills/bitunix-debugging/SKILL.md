@@ -16,15 +16,21 @@ The [Endpoint Index](#endpoint-index) below gives the HTTP method, path and rate
 
 
 
-#TPSL 
+#TPSL
 
-CANCEL_TPSL=https://www.bitunix.com/api-docs/futures/tp_sl/cancel_tp_sl_order.html
+CANCEL_TPSL: https://www.bitunix.com/api-docs/futures/tp_sl/cancel_tp_sl_order.html
+
 GET_TPSL_HISTORY=https://www.bitunix.com/api-docs/futures/tp_sl/get_history_tp_sl_order.html
+
 GET_PENDING_TPSL=https://www.bitunix.com/api-docs/futures/tp_sl/get_pending_tp_sl_order.html
+
 MODIFY_POSITION_TPSL=https://www.bitunix.com/api-docs/futures/tp_sl/modify_position_tp_sl_order.html
+
 MODIFY_TPSL=https://www.bitunix.com/api-docs/futures/tp_sl/modify_tp_sl_order.html
+
 PLACE_POSITION_TPSL=https://www.bitunix.com/api-docs/futures/tp_sl/place_position_tp_sl_order.html
-PLACE_TPSL=https://www.bitunix.com/api-docs/futures/tp_sl/place_tp_sl_order.html
+
+PLACE_TPSL:  https://www.bitunix.com/api-docs/futures/tp_sl/place_tp_sl_order.html
 
 
 # changlog
