@@ -38,7 +38,7 @@ PLACE_TPSL:  https://www.bitunix.com/api-docs/futures/tp_sl/place_tp_sl_order.ht
 https://www.bitunix.com/api-docs/futures/log/change_log.html
 
 
-#Account
+# Account
 
 GET_LEVERAGE_MARGIN_MODE=https://www.bitunix.com/api-docs/futures/account/get_leverage_and_margin_mode.html
 
@@ -55,7 +55,7 @@ GET_TRADING_SETTINGS=https://www.bitunix.com/api-docs/futures/account/get_tradin
 GET_SINGLE_ACCOUNT=https://www.bitunix.com/api-docs/futures/account/get_single_account.html
 
 
-#COMMON
+# COMMON
 
 https://www.bitunix.com/api-docs/futures/common/sign.html
 
@@ -63,12 +63,14 @@ https://www.bitunix.com/api-docs/futures/common introduction.html
 
 
 
-#ERROR_CODE
+# ERROR_CODE
+
 https://www.bitunix.com/api-docs/futures/ErrorCode/error_code.html
 
 
 
-#MARKET
+# MARKET
+
 https://www.bitunix.com/api-docs/futures/market/get_kline.html
 
 https://www.bitunix.com/api-docs/futures/market/get_funding_rate.html
@@ -84,7 +86,7 @@ https://www.bitunix.com/api-docs/futures/market/get_trading_pairs.html
 https://www.bitunix.com/api-docs/futures/market/get_tickers.html
 
 
-#POSITION
+# POSITION
 
 https://www.bitunix.com/api-docs/futures/position/get_position_tiers.html
 
@@ -93,32 +95,32 @@ https://www.bitunix.com/api-docs/futures/position/get_pending_positions.html
 https://www.bitunix.com/api-docs/futures/position/get_history_positions.html
 
 
-#TRADE
+# TRADE
 
-https://www.bitunix.com/api-docs/futures/trade/flash_close_position.html
+FLASHFCLOSE_POSITION=https://www.bitunix.com/api-docs/futures/trade/flash_close_position.html
 
-https://www.bitunix.com/api-docs/futures/trade/close_all_position.html
+CLOSE_ALL_POSITION=https://www.bitunix.com/api-docs/futures/trade/close_all_position.html
 
-https://www.bitunix.com/api-docs/futures/trade/cancel_all_orders.html
+CANCEL_ALL_ORDERS=https://www.bitunix.com/api-docs/futures/trade/cancel_all_orders.html
 
-https://www.bitunix.com/api-docs/futures/trade/cancel_orders.html
+CANCEL_ORDERS=https://www.bitunix.com/api-docs/futures/trade/cancel_orders.html
 
-https://www.bitunix.com/api-docs/futures/trade/batch_order.html
+BATCH_ORDER=https://www.bitunix.com/api-docs/futures/trade/batch_order.html
 
-https://www.bitunix.com/api-docs/futures/trade/get_pending_orders.html
+GET_PENDING_ORDERS=https://www.bitunix.com/api-docs/futures/trade/get_pending_orders.html
 
-https://www.bitunix.com/api-docs/futures/trade/get_order_detail.html
+GET_ORDER_DETAIL=https://www.bitunix.com/api-docs/futures/trade/get_order_detail.html
 
-https://www.bitunix.com/api-docs/futures/trade/get_history_orders.html
+GET_HISTORY_ORDERS=https://www.bitunix.com/api-docs/futures/trade/get_history_orders.html
 
-https://www.bitunix.com/api-docs/futures/trade/get_history_trades.html
+GET_HISTORY_TRADES=https://www.bitunix.com/api-docs/futures/trade/get_history_trades.html
 
-https://www.bitunix.com/api-docs/futures/trade/place_order.html
+PLACE_ORDER=https://www.bitunix.com/api-docs/futures/trade/place_order.html
 
-https://www.bitunix.com/api-docs/futures/trade/modify_order.html
+MODIFY_ORDER=https://www.bitunix.com/api-docs/futures/trade/modify_order.html
 
 
-#WEBSOCKET
+# WEBSOCKET
 
 https://websocket.org/reference/websocket-api?utm_source=academy&utm_medium=inline_link#key-benefits
 
@@ -145,24 +147,18 @@ https://www.bitunix.com/api-docs/futures/websocket/public/kline%20channel.html
 https://www.bitunix.com/api-docs/futures/websocket/public/Trade%20Channel.html
 
 
-#4_TPSL
+# 4_TPSL
 
 FOUR_TPSL=https://www.bitunix.com/hub/academy/essential-beginners-guide/futures-trading-guide/bitunix-futures-positions-guide-to-four-tp-sl-methods
 
 
 
-#ORDER_UNIT
+# ORDER_UNIT
 
 Order_unit_calculator=https://www.bitunix.com/hub/helpcenter/article/explanation-of-the-order-units-in-futures-trading?id=170
 
 
-#LIQ
+# LIQ
 
 
 LIQ_MECHANISM_TIERED_RISK_LIMIT=https://support.bitunix.com/hc/en-us/articles/32152530856601-Bitunix-Futures-Liquidation-Mechanism-and-Tiered-Risk-Limit
-
-
-
-
-
-
