@@ -16,7 +16,7 @@ The [Endpoint Index](#endpoint-index) below gives the HTTP method, path and rate
 
 
 
-#TPSL
+# TPSL
 
 CANCEL_TPSL: https://www.bitunix.com/api-docs/futures/tp_sl/cancel_tp_sl_order.html
 
@@ -59,7 +59,7 @@ GET_SINGLE_ACCOUNT=https://www.bitunix.com/api-docs/futures/account/get_single_a
 
 https://www.bitunix.com/api-docs/futures/common/sign.html
 
-https://www.bitunix.com/api-docs/futures/common introduction.html
+https://www.bitunix.com/api-docs/futures/common_introduction.html
 
 
 
